@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>LAINE – Inteligência para Investimentos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+    header {
+      padding: 20px;
+      text-align: center;
+      background: #020617;
+      font-size: 22px;
+      font-weight: bold;
+    }
+    .container {
+      padding: 20px;
+    }
+    .card {
+      background: #020617;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 20px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: #2563eb;
+      color: white;
+      font-size: 16px;
+      margin-top: 10px;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>LAINE 📈 Inteligência Artificial de Investimentos</header>
+
+<div class="container">
+
+  <div class="card">
+    <h3>Analisar Ação</h3>
+    <input placeholder="Ex: PETR4, VALE3, AAPL">
+    <button onclick="alert('Análise em desenvolvimento')">Analisar</button>
+  </div>
+
+  <div class="card">
+    <h3>Movimento da Ação</h3>
+    <canvas id="grafico"></canvas>
+  </div>
+
+</div>
+
+<script>
+const ctx = document.getElementById('grafico');
+new Chart(ctx, {
+  type: 'line',
+  data: {
+    labels: ['Jan','Fev','Mar','Abr','Mai','Jun'],
+    datasets: [{
+      label: 'Preço da Ação',
+      data: [10, 12, 9, 14, 15, 18],
+      borderWidth: 2
+    }]
+  }
+});
+</script>
+
+</body>
+</html>
